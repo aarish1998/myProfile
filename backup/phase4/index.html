@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Aarish Khan — Product Consultant | Senior Software Engineer</title>
+  <meta name="description"
+    content="Portfolio of [Aarish Khan] — Product Consultant | Senior Software Engineer. Sci-fi themed, dark UI.">
+  <!-- SEO & theme color -->
+  <meta name="theme-color" content="#0f1724">
+
+  <!-- Web-safe font stack with sci-fi fallback comment -->
+  <!-- To use a custom sci-fi font, drop the @font-face in style.css and update --font-heading -->
+  <link rel="preload" href="style.css" as="style">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark" id="top">
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- NAV / HEADER -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a class="logo" href="#top" aria-label="Home">
+        <!-- Sci-fi animated logo (gear + pulse) -->
+        <svg class="logo-svg" viewBox="0 0 120 120" preserveAspectRatio="xMidYMid meet" overflow="visible"
+          aria-hidden="true" focusable="false">
+
+          <defs>
+            <!-- Gradient for earth -->
+            <linearGradient id="earthGradient" x1="0" x2="1">
+              <stop offset="0" stop-color="var(--neon-blue)" />
+              <stop offset="1" stop-color="var(--neon-green)" />
+            </linearGradient>
+
+            <!-- Glow filter -->
+            <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="3" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+
+          <!-- Group with glow filter -->
+          <g filter="url(#glow)">
+            <!-- Earth -->
+            <circle cx="60" cy="60" r="18" fill="url(#earthGradient)" />
+
+            <!-- Orbit path (faint circle just for theme effect) -->
+            <circle cx="60" cy="60" r="36" fill="none" stroke="url(#earthGradient)" stroke-opacity="0.2"
+              stroke-width="1" />
+
+            <!-- Moon group: rotates around Earth -->
+            <g class="moon-orbit">
+              <circle class="moon" cx="96" cy="60" r="6" fill="#0b0f1a" stroke="url(#earthGradient)" stroke-width="2" />
+            </g>
+
+            <!-- Outer glow ring -->
+            <circle cx="60" cy="60" r="46" stroke="url(#earthGradient)" stroke-opacity="0.08" stroke-width="2"
+              fill="none" />
+          </g>
+        </svg>
+
+
+        <span class="logo-text">
+          <span class="name">Aarish Khan</span>
+          <span class="role">Product Consultant | Senior Software Engineer</span>
+        </span>
+      </a>
+
+      <!-- Navigation -->
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <button id="nav-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Toggle navigation">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+
+        <ul id="nav-list" class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <!-- MAIN -->
+  <main id="main">
+    <!-- HERO -->
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1 class="hero-title" aria-label="Aarish Khan — Product Consultant | Senior Software Engineer">
+            <span class="mono">Aarish Khan</span>
+            <small>Product Consultant | Senior Software Engineer</small>
+          </h1>
+          <p class="lead">
+          <div class="value-prop-grid">
+            <div class="value-prop">
+              <svg class="vp-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2L15 8L21 9L17 13L18 20L12 17L6 20L7 13L3 9L9 8L12 2Z" />
+              </svg>
+              <strong>Results-driven</strong>
+              <small>Proven delivery of enterprise-grade systems</small>
+            </div>
+
+            <div class="value-prop">
+              <svg class="vp-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg>
+              <strong>Secure & Compliant</strong>
+              <small>Deep MFT expertise with Axway suite</small>
+            </div>
+
+            <div class="value-prop">
+              <svg class="vp-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 12l9-9 9 9-9 9-9-9z" />
+              </svg>
+              <strong>Cloud Proficiency</strong>
+              <small>AWS · Azure · Hybrid deployments</small>
+            </div>
+
+            <div class="value-prop">
+              <svg class="vp-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 20l9-16H3l9 16z" />
+              </svg>
+              <strong>Problem Solver</strong>
+              <small>Complex issue resolution & performance tuning</small>
+            </div>
+
+            <div class="value-prop">
+              <svg class="vp-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M8 12h8M12 8v8" />
+              </svg>
+              <strong>Collaborative</strong>
+              <small>Cross-functional teamwork & global support</small>
+            </div>
+
+            <div class="value-prop">
+              <svg class="vp-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v18M3 12h18" />
+              </svg>
+              <strong>Growth Mindset</strong>
+              <small>Adaptable, learning-driven, future-focused</small>
+            </div>
+          </div>
+          </p>
+
+          <div class="hero-ctas">
+            <a id="download-cv" class="btn btn-primary" href="assets/cv/resume.pdf" download>Download CV (PDF)</a>
+            <a class="btn btn-ghost" href="#projects">View Projects</a>
+          </div>
+
+          <div class="icon-row" aria-hidden="true">
+            <!-- small tech / space themed inline svg icons for visual flair -->
+            <svg class="ico" viewBox="0 0 24 24">
+              <path d="M12 2L15 8L21 9L17 13L18 20L12 17L6 20L7 13L3 9L9 8L12 2Z" />
+            </svg>
+            <svg class="ico" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="3" />
+              <path d="M19 12a7 7 0 0 0-14 0" />
+            </svg>
+            <svg class="ico" viewBox="0 0 24 24">
+              <path
+                d="M12 3v3M12 18v3M4.2 6.2l2.1 2.1M17.7 15.7l2.1 2.1M1 12h3M20 12h3M4.2 17.8l2.1-2.1M17.7 8.3l2.1-2.1" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="false">
+          <!-- circular profile with glow -->
+          <div class="profile-frame" role="img" aria-label="Profile image of Your Name">
+            <img src="assets/images/profile.jpg" alt="Aarish Khan" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about section-reveal">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="muted">
+            <p>
+              • Results-driven Senior Software Engineer with 3+ years delivering enterprise-grade secure file transfer
+              (MFT) solutions.<br>
+              • Skilled in Axway’s MFT suite (SecureTransport, Transfer CFT, Sentinel, Secure Client) with deep
+              expertise in secure, scalable, and compliant data integration systems.<br>
+              • Adept at troubleshooting complex challenges and orchestrating on-prem, cloud, and hybrid deployments on
+              AWS and Azure.<br>
+              • Experienced in providing global technical support in high-stakes, customer-facing environments.<br>
+              • Recognized for solution-oriented thinking, cross-functional collaboration, and a growth mindset —
+              translating engineering rigor into tangible business value.
+            </p>
+
+
+            <ul class="about-list">
+              <li><strong>Location:</strong> Noida, India</li>
+              <li><strong>Experience:</strong> 3+ years in Axway Global Support, web & backend</li>
+              <li><strong>Stack:</strong> JavaScript, Node.js, React (or vanilla), CSS, Web APIs</li>
+            </ul>
+
+            <!-- CTA -->
+            <div class="cta-row">
+              <a href="#contact" class="btn btn-primary">Get in touch</a>
+              <a href="mailto:you@example.com" class="btn btn-ghost">Email me</a>
+            </div>
+          </div>
+
+          <aside class="about-stats" aria-hidden="true">
+            <!-- sci-fi badges -->
+            <div class="badge">
+              <svg class="badge-icon" viewBox="0 0 24 24">
+                <path d="M12 2 L15 8 L22 9 L17 14 L18 21 L12 17 L6 21 L7 14 L2 9 L9 8 Z" />
+              </svg>
+              <div class="badge-text">
+                <strong class="badge-title">Top Performer</strong>
+                <small class="badge-year">2025</small>
+              </div>
+            </div>
+
+            <div class="quick-links">
+              <a href="assets/cv/resume.pdf" class="card quick-link" download>
+                <strong>Download Resume</strong>
+                <small>PDF</small>
+              </a>
+              <a href="#projects" class="card quick-link">
+                <strong>Featured Projects</strong>
+                <small>3 items</small>
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESUME -->
+<section id="resume" class="section section-reveal">
+  <div class="container resume-grid">
+    <!-- Timeline -->
+    <div class="timeline" aria-label="Work experience timeline">
+      <div class="timeline-item">
+        <div class="ts-dot"></div>
+        <div class="ts-content card">
+          <h3>Senior Software Engineer — Acme Corp</h3>
+          <span class="ts-meta">2022 — Present</span>
+          <p>Worked on scalable microservices, real-time features, and platform performance.</p>
+          <ul>
+            <li>Led initiative to reduce page load by 45%.</li>
+            <li>Mentored junior engineers.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="ts-dot"></div>
+        <div class="ts-content card">
+          <h3>Software Engineer — Beta Inc</h3>
+          <span class="ts-meta">2019 — 2022</span>
+          <p>Built customer-facing applications and internal tooling.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="ts-dot"></div>
+        <div class="ts-content card">
+          <h3>MSc Computer Science — University</h3>
+          <span class="ts-meta">2017 — 2019</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Resume side (centered right) -->
+    <aside class="resume-side">
+      <div class="card skills-list">
+        <h4 class="skills-title">Core Skills</h4>
+        <ul>
+          <li>JavaScript · Node.js · REST APIs</li>
+          <li>HTML/CSS · Web Performance</li>
+          <li>Testing · CI/CD</li>
+        </ul>
+      </div>
+
+      <a class="card resume-download" href="assets/cv/resume.pdf" download>
+        <svg class="resume-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"
+                fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Download Resume (PDF)</span>
+      </a>
+    </aside>
+  </div>
+</section>
+
+
+    <!-- ACHIEVEMENTS -->
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="section section-reveal">
+      <div class="container">
+        <h2 class="section-title">Achievements</h2>
+        <p class="muted">Milestones and recognitions highlighted with neon badges.</p>
+
+        <div class="achievements-grid">
+          <!-- Achievement Card -->
+          <div class="card achievement">
+            <div class="badge-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 2 L15 8 L22 9 L17 14 L18 21 L12 17 L6 21 L7 14 L2 9 L9 8 Z" />
+              </svg>
+            </div>
+            <div class="achievement-body">
+              <h3 class="achievement-title">Best Project Award</h3>
+              <p class="achievement-meta">Recognized for innovative UI — 2024 Hackathon</p>
+            </div>
+          </div>
+
+          <!-- Achievement Card -->
+          <div class="card achievement">
+            <div class="badge-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="8" r="3" />
+                <path d="M4 20c1-3 6-4 8-4s7 1 8 4" />
+              </svg>
+            </div>
+            <div class="achievement-body">
+              <h3 class="achievement-title">Certified Cloud Developer</h3>
+              <p class="achievement-meta">Cloud certification — 2023</p>
+            </div>
+          </div>
+
+          <!-- Add more cards as needed -->
+        </div>
+      </div>
+    </section>
+
+
+    <!-- PROJECTS -->
+    <!-- PROJECTS -->
+    <section id="projects" class="section section-reveal">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="muted">Featured works — crafted with futuristic design & robust engineering.</p>
+
+        <!-- Filters -->
+        <div class="projects-controls">
+          <div class="filters" role="tablist" aria-label="Project filters">
+            <button class="filter active" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter" data-filter="frontend">Frontend</button>
+            <button class="filter" data-filter="backend">Backend</button>
+            <button class="filter" data-filter="tooling">Tooling</button>
+          </div>
+          <div class="project-search">
+            <input id="project-search" type="search" placeholder="Search projects..." aria-label="Search projects">
+          </div>
+        </div>
+
+        <!-- Grid of projects -->
+        <div id="projects-grid" class="projects-grid" aria-live="polite">
+          <article class="project-card" data-tags="frontend">
+            <div class="project-media">
+              <img data-src="assets/images/project1.jpg" alt="Project One screenshot" class="lazy" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Project One</h3>
+              <p class="project-meta">Short description of the project, tech used, and highlight.</p>
+              <div class="project-actions">
+                <a href="#" class="btn btn-sm">Live</a>
+                <a href="#" class="btn btn-sm btn-ghost">Source</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="backend tooling">
+            <div class="project-media">
+              <img data-src="assets/images/project2.jpg" alt="Project Two screenshot" class="lazy" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Project Two</h3>
+              <p class="project-meta">Short description. Use this card to showcase APIs, infra work, etc.</p>
+              <div class="project-actions">
+                <a href="#" class="btn btn-sm">Docs</a>
+                <a href="#" class="btn btn-sm btn-ghost">Repo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="frontend">
+            <div class="project-media">
+              <img data-src="assets/images/project3.jpg" alt="Project Three screenshot" class="lazy" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Project Three</h3>
+              <p class="project-meta">Short description for a UI/UX focused project.</p>
+              <div class="project-actions">
+                <a href="#" class="btn btn-sm">Demo</a>
+                <a href="#" class="btn btn-sm btn-ghost">Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SKILLS -->
+    <!-- SKILLS -->
+    <section id="skills" class="section section-reveal">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <p class="muted">Technical skills with animated neon progress bars and soft skills.</p>
+
+        <div class="skills-grid">
+          <div class="card skill">
+            <div class="skill-head">
+              <span class="skill-icon" aria-hidden="true">⚙️</span>
+              <strong class="skill-title">JavaScript</strong>
+              <span class="skill-percent" data-percent="90">90%</span>
+            </div>
+            <div class="progress-bar" aria-hidden="true">
+              <div class="progress" style="--pct: 0%"></div>
+            </div>
+          </div>
+
+          <div class="card skill">
+            <div class="skill-head">
+              <span class="skill-icon" aria-hidden="true">🌐</span>
+              <strong class="skill-title">Web Performance</strong>
+              <span class="skill-percent" data-percent="82">82%</span>
+            </div>
+            <div class="progress-bar" aria-hidden="true">
+              <div class="progress" style="--pct: 0%"></div>
+            </div>
+          </div>
+
+          <div class="card skill">
+            <div class="skill-head">
+              <span class="skill-icon" aria-hidden="true">🔒</span>
+              <strong class="skill-title">Security & Testing</strong>
+              <span class="skill-percent" data-percent="75">75%</span>
+            </div>
+            <div class="progress-bar" aria-hidden="true">
+              <div class="progress" style="--pct: 0%"></div>
+            </div>
+          </div>
+
+          <!-- Soft skills -->
+          <div class="card skill soft">
+            <strong class="skill-title">Leadership & Communication</strong>
+            <p class="muted">Mentoring, code review, and cross-team collaboration.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-reveal">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="muted">Send a quick message — form is accessible and styled with frosted-glass look.</p>
+
+        <div class="contact-grid">
+          <form id="contact-form" class="contact-form"
+            action="mailto:er.aarishkhan@gmail.com?subject=New%20Portfolio%20Contact" method="POST" enctype="text/plain"
+            aria-label="Contact form">
+
+            <h3 class="form-title">Get in Touch</h3>
+
+            <div class="form-group">
+              <label for="name">Name</label>
+              <div class="input-wrapper">
+                <svg class="input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 12c2.7 0 5-2.2 5-5s-2.3-5-5-5-5 2.2-5 5 2.3 5 5 5zM4 20c0-4 8-6 8-6s8 2 8 6v2H4v-2z"
+                    fill="currentColor" />
+                </svg>
+                <input id="name" name="Name" type="text" placeholder="Your full name" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <div class="input-wrapper">
+                <svg class="input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 4h16v16H4V4zm0 0l8 7 8-7" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <input id="email" name="Email" type="email" placeholder="you@example.com" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <div class="input-wrapper textarea-wrapper">
+                <svg class="input-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 4h16v12H5.17L4 18V4z" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <textarea id="message" name="Message" rows="5" placeholder="I'd like to chat about..."
+                  required></textarea>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">
+                <svg class="btn-icon" viewBox="0 0 24 24">
+                  <path d="M2 21l21-9L2 3v7l15 2-15 2v7z" fill="currentColor" />
+                </svg>
+                Send
+              </button>
+              <button type="reset" class="btn btn-ghost">
+                <svg class="btn-icon" viewBox="0 0 24 24">
+                  <path d="M6 18L18 6M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+                Reset
+              </button>
+            </div>
+          </form>
+
+
+
+          <aside class="contact-info">
+            <div class="card contact-card">
+              <h3>Contact Info</h3>
+
+              <p class="contact-item">
+                <!-- email icon -->
+                <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 4h16v16H4V4zm0 0l8 7 8-7" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <a href="mailto:you@example.com">you@example.com</a>
+              </p>
+
+              <p class="contact-item">
+                <!-- location icon -->
+                <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <circle cx="12" cy="9" r="2.5" fill="currentColor" />
+                </svg>
+                Your City, Country
+              </p>
+
+              <div class="socials" aria-label="Social links">
+                <a href="https://github.com/yourusername" aria-label="GitHub" class="social-btn" title="GitHub">
+                  <svg class="social-icon" viewBox="0 0 24 24">
+                    <path
+                      d="M12 .5a12 12 0 00-3.8 23.4c.6.1.8-.2.8-.5v-1.9c-3.3.7-4-1.6-4-1.6-.5-1.2-1.1-1.6-1.1-1.6-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.3 1.2 2.9.9.1-.7.4-1.2.7-1.5-2.7-.3-5.5-1.3-5.5-5.8 0-1.3.5-2.4 1.2-3.3-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.7.9 1.2 2 1.2 3.3 0 4.5-2.8 5.5-5.5 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.8.5A12 12 0 0012 .5z" />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+
+                <a href="https://linkedin.com/in/yourusername" aria-label="LinkedIn" class="social-btn"
+                  title="LinkedIn">
+                  <svg class="social-icon" viewBox="0 0 24 24">
+                    <path
+                      d="M4.98 3.5a2.5 2.5 0 11.02 0zM3 8h4v12H3zM9 8h3.8v1.7h.1c.5-.9 1.7-1.7 3.5-1.7 3.8 0 4.5 2.5 4.5 5.8V20h-4v-4.4c0-1 0-2.3-1.4-2.3-1.4 0-1.6 1.1-1.6 2.2V20H9z" />
+                  </svg>
+                  <span>LinkedIn</span>
+                </a>
+              </div>
+
+            </div>
+
+
+            <div class="card quick-contact">
+              <h4>Quick Links</h4>
+
+              <a class="link" href="assets/cv/resume.pdf" download>
+                <!-- download arrow icon -->
+                <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Download CV</span>
+              </a>
+
+              <a class="link" href="#projects">
+                <!-- projects / grid icon -->
+                <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 4h6v6H4V4zm10 0h6v6h-6V4zM4 14h6v6H4v-6zm10 0h6v6h-6v-6z" fill="currentColor" />
+                </svg>
+                <span>See Projects</span>
+              </a>
+            </div>
+
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+
+      <!-- Left: Brand / Logo -->
+      <div class="footer-brand">
+        <svg class="footer-logo" viewBox="0 0 120 120" aria-hidden="true">
+          <circle cx="60" cy="60" r="36" stroke="url(#g)" stroke-width="2" fill="none" />
+          <circle cx="60" cy="60" r="6" fill="url(#g)" />
+        </svg>
+        <div class="footer-text">
+          <strong>Aarish Khan</strong>
+          <small>Product Consultant · Senior Software Engineer</small>
+        </div>
+      </div>
+
+      <!-- Middle: Quick links -->
+      <nav class="footer-links" aria-label="Footer Navigation">
+        <a href="#about">About</a>
+        <a href="#resume">Resume</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <!-- Right: Social icons -->
+      <div class="footer-socials">
+        <a href="https://github.com/yourusername" aria-label="GitHub">
+          <svg class="social-icon" viewBox="0 0 24 24">
+            <path
+              d="M12 .5a12 12 0 00-3.8 23.4c.6.1.8-.2.8-.5v-1.9c-3.3.7-4-1.6-4-1.6-.5-1.2-1.1-1.6-1.1-1.6-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.3 1.2 2.9.9.1-.7.4-1.2.7-1.5-2.7-.3-5.5-1.3-5.5-5.8 0-1.3.5-2.4 1.2-3.3-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.7.9 1.2 2 1.2 3.3 0 4.5-2.8 5.5-5.5 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.8.5A12 12 0 0012 .5z" />
+          </svg>
+        </a>
+        <a href="https://linkedin.com/in/yourusername" aria-label="LinkedIn">
+          <svg class="social-icon" viewBox="0 0 24 24">
+            <path
+              d="M4.98 3.5a2.5 2.5 0 11.02 0zM3 8h4v12H3zM9 8h3.8v1.7h.1c.5-.9 1.7-1.7 3.5-1.7 3.8 0 4.5 2.5 4.5 5.8V20h-4v-4.4c0-1 0-2.3-1.4-2.3-1.4 0-1.6 1.1-1.6 2.2V20H9z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Bottom strip -->
+    <div class="footer-bottom">
+      <small>© <span id="year"></span> Aarish Khan — Crafted with ⚡ passion & perfection.</small>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+
+  <!-- JavaScript -->
+  <script src="script.js" defer></script>
+</body>
+
+</html>
